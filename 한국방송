@@ -103,6 +103,26 @@ http://koreatv.dothome.co.kr/kbslife.php
 http://koreatv.dothome.co.kr/kbsstory.php
 
 
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC 드라마넷
+https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=68C10C1503E33EA4EF4645173F91EB4025F738A58B0382293FD0D5aB462330D65Fa0F38C3A42DB4E60F839313FbEC15F9DB92FF1D6ACB2C0F996333305AD50EAEF8A80A3B3B2B4A14537398C62B65231C1A335DE4FA0E39CC6E4FD9214D0405474C2DAB28C7A9016EB5B6F7D87920C534D548D7BD12917758C98999135F6E7A1&v=3
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC 에브리원
+https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6DC1CA14B39D3CD46D4815BE38516A4EB56F34F5480F22C431E0DBaF762B3716B8a6A3613F42304D60533931FAbA2123C3F3B8C74265C797AFDA38D61A483991A5A2685237E343D81C5534B8B37F567C393CABC6982C0B9B2AE1EE2BE120FDB69FC8F985C78D19C0C76ECCB890CBF7A93F2FC2866BB74755D8BC353AF566F5D0&v=3
+
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , SBS Plus
+http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_plus
+
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] ,tvN Drama 
+https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , tvN Show 
+https://backup.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , tvN Story
+https://backup.760515.xyz/playlist/tvN%20STORY-playlist.m3u8
+
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3600001J9_20251029T003200SQUARE.png" [KRTV 삼성티브] , JTBC2
 https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
 https://jmp2.uk/stvp-KR3600001J9
@@ -119,7 +139,12 @@ https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_917118
 
 
 
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , ENA
+http://124.222.153.240/kakaotv/get_channel.php?channel=ena
 
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , 
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , 
 
 
 
