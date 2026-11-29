@@ -6,7 +6,7 @@ http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
 https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C007.png" [KRTV] , KBS2 
-http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0HuZEjvo2B.png" [KRTV korea2] , MBC 
@@ -37,6 +37,7 @@ https://ffff.jwsv.i234.me/alive/api/url.m3u8?m=url&s=tving&i=C01582&apikey=SUHO4
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C025.png" [Korea2] , 채널A
 http://43.164.132.11/kakaotv/get_channel.php?channel=channela
+https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://seeklogo.com/images/T/tv-chosun-logo-88F84B5FAE-seeklogo.com.png" [삼성티브 korean] , TV조선  
 http://43.164.132.11/kakaotv/get_channel.php?channel=tvchosun
@@ -51,7 +52,7 @@ https://jmp2.uk/stvp-KRBD2400001XD
 https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_215_6B2BDBDE.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/QnbAgi9fWM.png" Yonhap [삼성티브] , 연합뉴스TV
-https://ffff.jwsv.i234.me/alive/api/url.m3u8?m=url&s=wavve&i=Y01&apikey=SUHO421143
+https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
 
 
 
