@@ -9,14 +9,14 @@ https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0HuZEjvo2B.png" [KRTV korea2] , MBC 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0HuZEjvo2B.png" [KRTV korea2] , MBC.kr
 http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://ns1.tjmbc.co.kr/live/myStream.sdp/chunklist_w1392208922.m3u8
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/J7W5Ijt2pS.png" [KoreaTV3 iptvcat] , SBS 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/J7W5Ijt2pS.png" [KRTV KoreaTV3 iptvcat] , SBS 
 http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
 http://1.222.207.80:1935/live/cjbtv/chunklist_w38222235.m3u8
 https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8?checkedby:iptvcat.com
@@ -24,16 +24,16 @@ https://list.iptvcat.com/my_list/s/9ae09f8d45515a75e36d80b7930849ef.m3u8
 
 
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/LsNX14VdYW.png" [Korea2] , MBN 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/LsNX14VdYW.png" [KRTV] , MBN 
 http://43.164.132.11/kakaotv/get_channel.php?channel=mbn
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://seeklogo.com/images/T/tvn-korea-2012-logo-8F74714F46-seeklogo.com.png" [korea2] , tvN 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://seeklogo.com/images/T/tvn-korea-2012-logo-8F74714F46-seeklogo.com.png" [KRTV] , tvN.kr
 http://43.164.132.11/kakaotv/get_channel.php?channel=tvn
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C019.png" [Korea2] , JTBC 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C019.png" [KRTV Korea2] , JTBC 
 https://ffff.jwsv.i234.me/alive/api/url.m3u8?m=url&s=tving&i=C01582&apikey=SUHO421143
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C025.png" [Korea2] , 채널A
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C025.png" [KRTV Korea2] , 채널A
 http://43.164.132.11/kakaotv/get_channel.php?channel=channela
 https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
 
@@ -48,32 +48,33 @@ https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8
 http://43.164.132.11/kakaotv/get_channel.php?channel=ytn
 https://jmp2.uk/stvp-KRBD2400001XD
 https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_215_6B2BDBDE.m3u8
+https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_9171188557012390620_hls.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/QnbAgi9fWM.png" Yonhap [삼성티브] , 연합뉴스TV
 https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
 
 
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0YjtTy2rDu.png" [] , SBS Golf 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0YjtTy2rDu.png" [KRTV] , SBS Golf 
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_golf
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/SBS%20Goft%202-112.html?secr=" [] , SBS Golf2 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/SBS%20Goft%202-112.html?secr=" [KRTV] , SBS Golf2 
 http://43.164.132.11/kakaotv/get_channel.php?channel=jtbc3
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/J%20%EA%B3%A8%ED%94%84-88.html?secr=" [korea2] , JTBC Golf
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/J%20%EA%B3%A8%ED%94%84-88.html?secr=" [KRTV] , JTBC Golf
 http://43.164.132.11/kakaotv/get_channel.php?channel=j_golf
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ns/2020/03/11/NISI20200311_0000492498_web.jpg" [korea2] , JTBC GOLF&SPORTS
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ns/2020/03/11/NISI20200311_0000492498_web.jpg" [korea2] , JTBC SPORTS
 http://www.hwado.net/webtv/catv/58.php
 http://211.110.63.98/jtbc3sports1/_definst_/32E28CFC070F873F25913C79D8AAADBEAD1397047A173437D49BA1D34AEB6731/chunklist_w525103698.m3u8
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://nspotv1.com/uploads/tv/logos/107.png" [korean] , SPOTV Golf&Health
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://nspotv1.com/uploads/tv/logos/107.png" [KRTV] , SPOTV Golf&Health
 http://124.222.153.240/kakaotv/get_channel.php?channel=spotv_golf_health
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR44000010Y_20250827T010239SQUARE.png" [삼성티브] , 스크린골프존 
 https://jmp2.uk/stvp-KR44000010Y
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/Billiards%20TV-93.html?secr=" [삼성티브 KRTV] 빌리어즈티비 , Billiards TV
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://kakotv.com/live/Billiards%20TV-93.html?secr=" [삼성티브 KRTV] 빌리어즈티비 , BilliardsTV
 http://43.164.132.11/kakaotv/get_channel.php?channel=billiards_tv
 
 
@@ -101,10 +102,10 @@ http://koreatv.dothome.co.kr/kbslife.php
 http://koreatv.dothome.co.kr/kbsstory.php
 
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC 드라마넷
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC드라마
 https://dramaottsd.imbc.com/plus_drama_sd/_definst_/drama_sd.stream/chunklist.m3u8?_lsu_sa_=68C10C1503E33EA4EF4645173F91EB4025F738A58B0382293FD0D5aB462330D65Fa0F38C3A42DB4E60F839313FbEC15F9DB92FF1D6ACB2C0F996333305AD50EAEF8A80A3B3B2B4A14537398C62B65231C1A335DE4FA0E39CC6E4FD9214D0405474C2DAB28C7A9016EB5B6F7D87920C534D548D7BD12917758C98999135F6E7A1&v=3
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC 에브리원
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , MBC Every1
 https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist.m3u8?_lsu_sa_=6DC1CA14B39D3CD46D4815BE38516A4EB56F34F5480F22C431E0DBaF762B3716B8a6A3613F42304D60533931FAbA2123C3F3B8C74265C797AFDA38D61A483991A5A2685237E343D81C5534B8B37F567C393CABC6982C0B9B2AE1EE2BE120FDB69FC8F985C78D19C0C76ECCB890CBF7A93F2FC2866BB74755D8BC353AF566F5D0&v=3
 
 
@@ -112,14 +113,15 @@ https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_plus
 
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] ,tvN Drama 
-https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
-
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , tvN Show 
 https://backup.760515.xyz/playlist/tvN%20SHOW-playlist.m3u8
 
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] ,tvN Drama 
+https://backup.760515.xyz/playlist/tvN%20DRAMA-playlist.m3u8
+
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , tvN Story
 https://backup.760515.xyz/playlist/tvN%20STORY-playlist.m3u8
+
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR3600001J9_20251029T003200SQUARE.png" [KRTV 삼성티브] , JTBC2
 https://backup.760515.xyz/playlist/JTBC2-playlist.m3u8
@@ -129,12 +131,13 @@ https://jmp2.uk/stvp-KR3600001J9
 https://backup.760515.xyz/playlist/JTBC4-playlist.m3u8
 https://jmp2.uk/stvp-KR3600002ZY
 
+
 #EXTINF:-1 group-title="한국방송" [korean] , TVCHOSUN2
 http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8?checkedby:iptvcat.com
 
-#EXTINF:-1 group-title="한국방송" [East1001] , YTN 24
-https://ytnlive.ytn.co.kr/ytn/_definst_/ytnlive_stream_20220426/medialist_9171188557012390620_hls.m3u8
 
+#EXTINF:-1 group-title="한국방송" [East1001] , YTN2
+https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
 
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , ENA
