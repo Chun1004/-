@@ -83,11 +83,11 @@ http://43.164.132.11/kakaotv/get_channel.php?channel=billiards_tv
 http://43.164.132.11/kakaotv/get_channel.php?channel=ocn
 http://sho0tyz.i234.me:9981/stream/channelid/1714327810?auth=Pzt3k0z1Dbjo2Qqt0Py.QVKcNoJA&profile=pass
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.T1Sn4XnuTmBEm4b-0Mc-_QHaF9?cb=thfc1&pid=ImgDet&w=203&h=162&c=7&o=7&rm=3" [ViSearch] , OCN Movies 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.T1Sn4XnuTmBEm4b-0Mc-_QHaF9?cb=thfc1&pid=ImgDet&w=203&h=162&c=7&o=7&rm=3" [ViSearch] , OCN Movies2
 http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies
 http://sho0tyz.i234.me:9981/stream/channelid/705683122?auth=Pzt3k0z1Dbjo2Qqt0Py.QVKcNoJA&profile=pass
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="https://thf.bing.com/th/id/OIP.wKt1wBBtMnsdCe1J-f01aAAAAA?w=125&h=99&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" [KRTV ViSearch] , OCN Movies2 
+#EXTINF:-1 group-title="한국방송" tvg-logo="https://thf.bing.com/th/id/OIP.wKt1wBBtMnsdCe1J-f01aAAAAA?w=125&h=99&c=7&r=0&o=7&cb=thfc1&pid=1.7&rm=3" [KRTV ViSearch] , The Movie
 http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies2
 
 
@@ -111,6 +111,14 @@ https://every1ottsd.imbc.com/plus_every1_sd/_definst_/every1_sd.stream/chunklist
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [korea2] , SBS Plus
 http://124.222.153.240/kakaotv/get_channel.php?channel=sbs_plus
+
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , MBN플러스
+https://backup.760515.xyz/playlist/MBN%20%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
+
+
+#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , ,채널A플러스
+https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A%ED%94%8C%EB%9F%AC%EC%8A%A4-playlist.m3u8
 
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , tvN Show 
@@ -143,9 +151,12 @@ https://backup.760515.xyz/playlist/YTN2-playlist.m3u8
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , ENA
 http://124.222.153.240/kakaotv/get_channel.php?channel=ena
 
-#EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , 
+
+
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="" [KRTV] , 
+
+ 
 
 
 
