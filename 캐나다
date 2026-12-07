@@ -40,6 +40,10 @@ https://uzzu.tv/hls/3484.85bb1cd86d3219a7287ce1bc/93.m3u8
 https://jmp2.uk/stvp-CA1300004QB
 
 
+#EXTINF:-1 group-title="캐나다" tvg-logo="" [] , 
+#EXTINF:-1 group-title="캐나다" tvg-logo="" [] , Deal or No Deal
+https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8
+
 
 #EXTINF:-1 group-title="캐나다" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" [Public] , Love Nature
 https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
