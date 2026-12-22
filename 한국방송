@@ -10,11 +10,11 @@ http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
 https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/0HuZEjvo2B.png" [KRTV korea2] , MBC
-http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
 https://backup.760515.xyz/playlist/MBC-playlist.m3u8
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://ns1.tjmbc.co.kr/live/myStream.sdp/chunklist_w1392208922.m3u8
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/J7W5Ijt2pS.png" [KRTV KoreaTV3 iptvcat] , SBS 
 http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
@@ -31,6 +31,7 @@ http://43.164.132.11/kakaotv/get_channel.php?channel=mbn
 http://43.164.132.11/kakaotv/get_channel.php?channel=tvn
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C019.png" [KRTV Korea2] , JTBC 
+https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTgwMTg4NTQsInBhdGgiOiIvbzIifQ.L5d1Q0UwkbDFewY-Of6yYWC84uNeYAakjZkA7wbc0bY
 http://141.164.53.195/live/get_channel.php?channel=jtbc
 
 #EXTINF:-1 group-title="한국방송" tvg-logo="https://hahatv3.com/data/tv/icons/C025.png" [KRTV Korea2] , 채널A
